@@ -1,5 +1,3 @@
-# Base Text Component
-
 ##  Params
 * variant?: UIButtonVariant
 
