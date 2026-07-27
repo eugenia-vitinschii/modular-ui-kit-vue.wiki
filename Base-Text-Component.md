@@ -1,5 +1,3 @@
-# Base Text Component
-
 Polymorphic typography component that dynamically renders text as any HTML tag or Vue component (p, h1-h6, span, a, router-link) using Vue's <component :is="...">.
 
 ```
@@ -40,5 +38,6 @@ export type UITextType = 'heading' | 'subheading' | 'body-text'
 ```
 <base-text>Rendered as default paragraph</base-text>
 ```
+## Demo
 <img width="1098" height="279" alt="Снимок экрана 2026-07-27 в 16 33 41" src="https://github.com/user-attachments/assets/f3bbdfdc-eddb-4c77-9175-924c0806a784" />
 
