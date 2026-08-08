@@ -1,5 +1,7 @@
-## Importimport { MukInput } from 'modular-ui-kit-vue'
-
+## Import
+```
+import { MukInput } from 'modular-ui-kit-vue'
+```
 ## Props
 
 * modelValue: string | number | undefined
