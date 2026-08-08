@@ -1,5 +1,5 @@
 ## Import
-```
+```ts
 import { MukInput } from 'modular-ui-kit-vue'
 ```
 ## Props
