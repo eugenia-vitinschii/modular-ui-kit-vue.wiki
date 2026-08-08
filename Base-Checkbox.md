@@ -1,14 +1,19 @@
-## Params
-* modelValue: boolean
-* label?: string
-* hint?: string
-* error?: string
-* disabled?: boolean
+## Import
 
-## Default Params
-* disabled: false
+```
+import { } from 'modular-ui-kit-vue'
+```
+
+## Props
+
+* 
+
+## Types
+
 
 ## Usage
+```vue
 ```
-<base-checkbox v-model="disabledUnchecked" label="Unavailable option" disabled />
-```
+
+
+
