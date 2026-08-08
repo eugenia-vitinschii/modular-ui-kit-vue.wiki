@@ -1,6 +1,7 @@
 ## Import
-```
-import {MukSelect } from 'modular-ui-kit-vue'
+
+```ts
+import { MukSelect } from 'modular-ui-kit-vue'
 ```
 
 ## Params
@@ -13,7 +14,7 @@ import {MukSelect } from 'modular-ui-kit-vue'
 * disabled?: boolean, default: false
 
 ## Types
-```
+```ts
 type Option = {
    label: string
    value: string | number
