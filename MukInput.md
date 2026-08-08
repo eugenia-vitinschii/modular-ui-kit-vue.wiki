@@ -1,4 +1,4 @@
-import { MukInput } from 'modular-ui-kit-vue'
+## Importimport { MukInput } from 'modular-ui-kit-vue'
 
 ## Props
 
