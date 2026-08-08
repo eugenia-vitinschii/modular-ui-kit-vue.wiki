@@ -21,11 +21,8 @@ import { MukButton} from 'modular-ui-kit-vue'
 
 ## Usage
 ```vue
- <muk-button :variant="'secondary'" @click="handleRegister">register</muk-button>
+ <muk-button variant="secondary" @click="handleRegister">register</muk-button>
 ```
-```js
-const handleRegister = () => {
-   router.push('/auth/register')
-}
-```
+
+
 
