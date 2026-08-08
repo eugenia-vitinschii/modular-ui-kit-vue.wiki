@@ -1,6 +1,6 @@
 ## Import
 
-```
+```ts
 import { MukIconButton} from 'modular-ui-kit-vue'
 ```
 
