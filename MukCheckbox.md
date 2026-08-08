@@ -1,6 +1,6 @@
 ## Import
 
-```vue
+```ts
 import { MukCheckbox } from 'modular-ui-kit-vue'
 ```
 
