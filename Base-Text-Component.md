@@ -1,9 +1,7 @@
-Polymorphic typography component that dynamically renders text as any HTML tag or Vue component (p, h1-h6, span, a, router-link) using Vue's <component :is="...">.
+## ImportPolymorphic typography component that dynamically renders text as any HTML tag or Vue component (p, h1-h6, span, a, router-link) using Vue's <component :is="...">.
 
-```
-<component :is="as">
-      <slot></slot>
-   </component>
+```vue
+<component :is="as"><slot></slot></component>
 ```
 ##  Params
 * variant: color types 
