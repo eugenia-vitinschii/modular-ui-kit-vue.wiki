@@ -19,7 +19,7 @@ _Note: The muk-heading, muk-subheading, and muk-body-text variants include built
 ## Types
 * UIVariant = 'primary' | 'danger' | 'warning' | 'success' | 'secondary'
 * UITextVariant = UIVariant | 'muted'
-* UITextType = 'muk-heading' | 'muk-subheading' | 'muk-body-text'
+* UITextType = 'muk-heading' | 'muk-subheading' | 'muk-body-text' | 'muk-none'
 * UITextAlign = 'left' | 'center' | 'right'
 
 ## Usage
