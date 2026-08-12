@@ -38,3 +38,6 @@ Overlays
 Typography
 
 - MukText: Standardized typography component
+
+Data Display
+- MukBadge: Compact badge component with icon, text, and size options
